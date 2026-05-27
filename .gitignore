@@ -1,0 +1,24 @@
+# Local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and local config
+.env
+.env.*
+*.local
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Office temporary files
+~$*
+
+# Runtime logs and caches
+*.tmp
+*.bak
+.pytest_cache/
