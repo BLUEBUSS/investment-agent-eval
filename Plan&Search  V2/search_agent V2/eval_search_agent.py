@@ -29,8 +29,8 @@ from jinja2 import Template
 # ============================================================
 
 # OpenAI API配置
-OPENAI_API_KEY = 'sk-FxljkokYbcbvl0vNFfDnGwPAZaRrnn39Dlua8jr4kx0rGM9A'
-OPENAI_BASE_URL = 'https://www.dmxapi.cn/v1'
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
+OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")
 
 # 模型配置
 MODEL_NAME = "deepseek-v3.2-exp-thinking"
